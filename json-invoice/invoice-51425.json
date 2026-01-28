@@ -1,0 +1,334 @@
+{
+  "invoiceNumber": "51425",
+  "periodFrom": "01/01/2025",
+  "periodTo": "01/31/2025",
+  "invoiceDate": "12/11/2025",
+  "dueDate": "12/25/2025",
+  "currency": "USD",
+  "monthlyMinimum": -15000.0,
+  "servicesSummary": [
+    {
+      "service": "Processing Services",
+      "amountDue": 56671.96
+    },
+    {
+      "service": "Customer Services",
+      "amountDue": 2500.0
+    }
+  ],
+  "processingServices": [
+    {
+      "billingCode": "MPREE00001",
+      "description": "Card Account Setup",
+      "unit": "Account",
+      "product": "Single Load",
+      "quantity": 1708,
+      "rate": 0.1,
+      "amountDue": 170.8
+    },
+    {
+      "billingCode": "MPREE00001B",
+      "description": "Chip EMV Card Account Setup",
+      "unit": "Card",
+      "product": "",
+      "quantity": 1708,
+      "rate": 0.04,
+      "amountDue": 68.32
+    },
+    {
+      "billingCode": "MPREE00003",
+      "description": "Cardholder PIN Generation and Change",
+      "unit": "Generation",
+      "product": "",
+      "quantity": 2823,
+      "rate": 0.055,
+      "amountDue": 155.26
+    },
+    {
+      "billingCode": "MPREE00002",
+      "description": "Account Activation",
+      "unit": "Activation",
+      "product": "",
+      "quantity": 1708,
+      "rate": 0.055,
+      "amountDue": 93.94
+    },
+    {
+      "billingCode": "MPREE00004",
+      "description": "Account on File",
+      "unit": "Card",
+      "product": "Single Load",
+      "quantity": 50000,
+      "rate": 0.1,
+      "amountDue": 5000.0
+    },
+    {
+      "billingCode": "MPREE00006",
+      "description": "Skeleton Account on File",
+      "unit": "Card",
+      "product": "",
+      "quantity": 57,
+      "rate": 0.02,
+      "amountDue": 1.14
+    },
+    {
+      "billingCode": "MPREE00022",
+      "description": "Automated Portfolio Management",
+      "unit": "Write-off",
+      "product": "",
+      "quantity": 11,
+      "rate": 0.1,
+      "amountDue": 1.1
+    },
+    {
+      "billingCode": "MPREE00007C",
+      "description": "Network Transactions - ATM",
+      "unit": "Transaction",
+      "product": "",
+      "quantity": 4843,
+      "rate": 0.045,
+      "amountDue": 217.94
+    },
+    {
+      "billingCode": "MPREE00007B",
+      "description": "Network Transactions - PIN",
+      "unit": "Transaction",
+      "product": "",
+      "quantity": 8696,
+      "rate": 0.045,
+      "amountDue": 391.32
+    },
+    {
+      "billingCode": "MPREE00007A",
+      "description": "Signature Transactions",
+      "unit": "Transaction",
+      "product": "",
+      "quantity": 100000,
+      "rate": 0.045,
+      "amountDue": 4500.0
+    },
+    {
+      "billingCode": "MPREE00008E",
+      "description": "Non Network Load Transfers",
+      "unit": "Transaction",
+      "product": "",
+      "quantity": 63993,
+      "rate": 0.05,
+      "amountDue": 3199.65
+    },
+    {
+      "billingCode": "MPREE00008C",
+      "description": "Non-Monetary Record Update",
+      "unit": "Transaction",
+      "product": "",
+      "quantity": 28376,
+      "rate": 0.025,
+      "amountDue": 709.4
+    },
+    {
+      "billingCode": "MPREE00008B",
+      "description": "All Other Non Network Transactions",
+      "unit": "Transaction",
+      "product": "",
+      "quantity": 28623,
+      "rate": 0.05,
+      "amountDue": 1431.15
+    },
+    {
+      "billingCode": "MPDXX00500",
+      "description": "Monthly Discounts",
+      "unit": "Month",
+      "product": "",
+      "quantity": 1,
+      "rate": -5438.96,
+      "amountDue": -5438.96
+    },
+    {
+      "billingCode": "MPREE07009",
+      "description": "API (Pull) Subscription Fee",
+      "unit": "Month",
+      "product": "",
+      "quantity": 1,
+      "rate": 2000.0,
+      "amountDue": 2000.0
+    },
+    {
+      "billingCode": "MPREE00009",
+      "description": "Pull API Account On File",
+      "unit": "Card",
+      "product": "",
+      "quantity": 50000,
+      "rate": -1000.0,
+      "amountDue": -1000.0
+    },
+    {
+      "billingCode": "MPREE00010",
+      "description": "Push API - Account on File",
+      "unit": "Card",
+      "product": "",
+      "quantity": 25000,
+      "rate": -1500.0,
+      "amountDue": -1500.0
+    },
+    {
+      "billingCode": "MPREE07010",
+      "description": "API (Push) Subscription Fee",
+      "unit": "Month",
+      "product": "",
+      "quantity": 1,
+      "rate": 3000.0,
+      "amountDue": 3000.0
+    },
+    {
+      "billingCode": "MAREE07015",
+      "description": "Customer Service Portal Maintenance",
+      "unit": "Month",
+      "product": "",
+      "quantity": 1,
+      "rate": 1250.0,
+      "amountDue": 1250.0
+    },
+    {
+      "billingCode": "MAREE08015",
+      "description": "Customer Service Portal Access",
+      "unit": "User",
+      "product": "",
+      "quantity": 5,
+      "rate": -50.0,
+      "amountDue": -1000.0
+    },
+    {
+      "billingCode": "MAREE08015",
+      "description": "Customer Service Portal Access",
+      "unit": "User",
+      "product": "",
+      "quantity": 20,
+      "rate": -35.0,
+      "amountDue": -700.0
+    },
+    {
+      "billingCode": "MAREE08011",
+      "description": "Administrative Portal Access (C Manager)",
+      "unit": "User",
+      "product": "",
+      "quantity": 7,
+      "rate": -20.0,
+      "amountDue": -140.0
+    },
+    {
+      "billingCode": "MAREE07011",
+      "description": "Administrative Portal Maintenance Fee",
+      "unit": "Month",
+      "product": "",
+      "quantity": 1,
+      "rate": 1000.0,
+      "amountDue": 1000.0
+    },
+    {
+      "billingCode": "MAREE04252B",
+      "description": "MT Only - Text Messaging - Push Notifications",
+      "unit": "Message",
+      "product": "",
+      "quantity": 17697,
+      "rate": 0.035,
+      "amountDue": 619.4
+    },
+    {
+      "billingCode": "MAREE04271A",
+      "description": "Card Provisioning Fee - Digital Wallets",
+      "unit": "Per PAN/Enrollment",
+      "product": "",
+      "quantity": 2877,
+      "rate": 0.05,
+      "amountDue": 143.85
+    },
+    {
+      "billingCode": "MAREE04271",
+      "description": "Mobile Transaction Fee - Digital Wallets",
+      "unit": "Transaction",
+      "product": "",
+      "quantity": 159630,
+      "rate": 0.01,
+      "amountDue": 1596.3
+    },
+    {
+      "billingCode": "MAREE04270B",
+      "description": "Verified by Visa Enrollment",
+      "unit": "Enrollment",
+      "product": "",
+      "quantity": 1708,
+      "rate": 0.1,
+      "amountDue": 170.8
+    },
+    {
+      "billingCode": "MAREE04270A",
+      "description": "Verified by Visa Account Holder - Maintenance",
+      "unit": "Account/Month",
+      "product": "",
+      "quantity": 1708,
+      "rate": 0.02,
+      "amountDue": 34.16
+    },
+    {
+      "billingCode": "MAREE07270",
+      "description": "Network-based Authentication 3D Secure - Subscription Fee",
+      "unit": "Month",
+      "product": "",
+      "quantity": 1,
+      "rate": 3000.0,
+      "amountDue": 3000.0
+    },
+    {
+      "billingCode": "MAREE04270",
+      "description": "Network-based 3D Secure - Account on File",
+      "unit": "Card",
+      "product": "",
+      "quantity": 76019,
+      "rate": -1500.0,
+      "amountDue": -1140000.0
+    },
+    {
+      "billingCode": "MAMEE01156",
+      "description": "Yellow Path Live Agent Monthly Minimum",
+      "unit": "Month",
+      "product": "",
+      "quantity": 1,
+      "rate": 2500.0,
+      "amountDue": 2500.0
+    },
+    {
+      "billingCode": "MPMXX00000Z",
+      "description": "Advanced Monthly Minimum Invoiced - Processing Services",
+      "unit": "Month",
+      "product": "",
+      "quantity": 1,
+      "rate": -15000.0,
+      "amountDue": -15000.0
+    }
+  ],
+  "bankDetails": {
+    "accountNumber": "207753393",
+    "routingNumbers": {
+      "ACH": "322271724",
+      "Wire": "321171184"
+    },
+    "swiftCode": "CITIUS33"
+  },
+  "termsAndConditions": [
+    {
+      "term": "All charges are in U.S dollars. Invoices are due within (14) Business days after i2c has delivered an invoice."
+    },
+    {
+      "term": "Accounts not paid within terms are subject to 1.5% monthly finance charge."
+    },
+    {
+      "term": "All charges are to be paid in full without offset for any amounts then in dispute."
+    },
+    {
+      "term": "Prices set forth herein are exclusive of all taxes."
+    },
+    {
+      "term": "For general and billing inquires, please contact the dedicated i2c account manager while copying billing@i2cinc.com"
+    }
+  ],
+  "source_file": "invoice-51425.md"
